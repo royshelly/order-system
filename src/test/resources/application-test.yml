@@ -7,16 +7,23 @@ spring:
   jpa:
     hibernate:
       ddl-auto: create-drop
+    show-sql: false
     properties:
       hibernate:
         dialect: org.hibernate.dialect.H2Dialect
-  cloud:
-    aws:
-      sqs:
-        enabled: false
+  h2:
+    console:
+      enabled: false
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+    serialization:
+      write-dates-as-timestamps: false
 
-ORDER_API_KEY: test-api-key
+order:
+  api:
+    key: test-api-key
 
 logging:
   level:
     root: WARN
+    com.ordermanagement: INFO
