@@ -1,10 +1,12 @@
 .gradle/
 build/
+out/
+bin/
+.idea/
 *.class
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
-out/
-.idea/
+*.log
 *.iml
 *.iws
 *.ipr
